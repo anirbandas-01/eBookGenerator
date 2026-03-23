@@ -6,6 +6,8 @@ const connectDB = require("./config/db");
 
 const authRoutes = require('./routes/authRoutes');
 const bookRoutes = require('./routes/bookRoutes');
+const aiRoutes = require('./routes/aiRoutes');
+
 
 const app = express();
 
@@ -30,6 +32,7 @@ app.use("/backend/uploads", express.static(path.join(__dirname, "uploads")));
 //Routes here 
 app.use("/api/auth", authRoutes);
 app.use("/api/books", bookRoutes);
+app.use("/api/ai", aiRoutes);
 
 
 //Start server
